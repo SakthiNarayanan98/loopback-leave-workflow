@@ -1,0 +1,31 @@
+{
+  "name": "loopback-leave-workflow",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@loopback/boot": "^7.0.14",
+    "@loopback/context": "^7.0.14",
+    "@loopback/core": "^6.1.11",
+    "@loopback/express": "^7.0.14",
+    "@loopback/http-server": "^6.0.14",
+    "@loopback/openapi-v3": "^10.0.14",
+    "@loopback/repository": "^7.0.14",
+    "@loopback/rest": "^14.0.14",
+    "@loopback/service-proxy": "^7.0.14",
+    "reflect-metadata": "^0.2.2",
+    "tslib": "^2.8.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}

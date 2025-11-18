@@ -1,0 +1,25 @@
+{
+  "initialStatus": "PENDING",
+  "stages": [
+    {
+      "name": "PENDING",
+      "next": "MANAGER_APPROVAL",
+      "allowedRoles": ["EMPLOYEE"]
+    },
+    {
+      "name": "MANAGER_APPROVAL",
+      "next": "HR_APPROVAL",
+      "allowedRoles": ["MANAGER"]
+    },
+    {
+      "name": "HR_APPROVAL",
+      "next": "APPROVED",
+      "allowedRoles": ["HR"]
+    },
+    {
+      "name": "APPROVED",
+      "next": null,
+      "allowedRoles": []
+    }
+  ]
+}
